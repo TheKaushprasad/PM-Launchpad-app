@@ -12,7 +12,7 @@ import { useAuth } from '../context/AuthContext';
 import { AuthModal } from './auth/AuthModal';
 import { useScrollReveal } from './motion/useScrollReveal';
 import { usePathProgress } from './motion/usePathProgress';
-import { isAssignmentSolverEnabled, isPrdCoachEnabled, isProductStrategyEnabled } from '../lib/featureFlags';
+import { isAiPmCourseEnabled, isAssignmentSolverEnabled, isPrdCoachEnabled, isProductStrategyEnabled } from '../lib/featureFlags';
 
 export const LandingPage: React.FC = () => {
   const navigate = useNavigate();
@@ -486,6 +486,15 @@ export const LandingPage: React.FC = () => {
                       <span>🚀</span>
                       <span>45 Days PM Launchpad</span>
                     </button>
+                    {isAiPmCourseEnabled && (
+                      <button
+                        onClick={() => navigate('/ai-pm')}
+                        className="w-full text-left px-3 py-2.5 rounded-xl hover:bg-emerald-50 text-xs font-bold text-slate-800 hover:text-emerald-800 transition-colors flex items-center gap-2 cursor-pointer"
+                      >
+                        <span>🤖</span>
+                        <span>PM → AI PM</span>
+                      </button>
+                    )}
                   </motion.div>
                 )}
               </AnimatePresence>
@@ -749,6 +758,14 @@ export const LandingPage: React.FC = () => {
               >
                 45 Days PM Launchpad
               </button>
+              {isAiPmCourseEnabled && (
+                <button
+                  onClick={() => { setMobileMenuOpen(false); navigate('/ai-pm'); }}
+                  className="w-full text-left py-2 font-semibold text-slate-800"
+                >
+                  PM → AI PM
+                </button>
+              )}
               <div className="py-1">
                 <button 
                   onClick={() => { setMobileMenuOpen(false); navigate('/tools'); }} 

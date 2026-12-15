@@ -44,6 +44,11 @@ const STATIC: Record<string, Omit<RouteMeta, 'canonicalPath'>> = {
     title: withBrand('About the Free Product Management Course'),
     description: 'Who The NooB PM is for, how the 45-day product management course works, and how to get the most out of it.',
   },
+  '/ai-pm': {
+    title: withBrand('PM to AI PM: Free AI Product Management Course'),
+    description:
+      'Go from product manager to AI product manager: LLMs, prompt engineering, MCP, AI agents, RAG, AI system design, evals and observability. One lesson a day, with videos and quizzes.',
+  },
   '/projects': {
     title: withBrand('Real-World Product Management Projects for Your Portfolio'),
     description:
@@ -201,6 +206,7 @@ export function indexablePaths(): string[] {
     ...LESSONS.map((l) => l.day).sort((a, b) => a - b).map((d) => `/dashboard/day/${d}`),
     ...MODULES.map((m) => `/dashboard/${m.id}`),
     '/dashboard/about',
+    '/ai-pm',
     '/projects',
     ...REAL_WORLD_PROJECTS.map((p) => `/projects/${p.id}`),
     ...allQuestionPaths(),

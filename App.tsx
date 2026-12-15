@@ -53,7 +53,7 @@ import { VerifyEmailGate } from './components/auth/VerifyEmailGate';
 // except to invited testers.
 const interviewStudio = <InterviewGate />;
 
-// The PM → AI PM course is local-only: its code is only loaded when switched on, and the live
+// The PM → AI PM course is live; its code is only loaded when switched on, and when it is off the
 // site sends /ai-pm to the dashboard (see lib/featureFlags.ts).
 const AiPmCourse = isAiPmCourseEnabled ? lazy(() => import('./components/aipm/AiPmCourse')) : null;
 const aiPmCourse = AiPmCourse ? <AiPmCourse /> : <Navigate to="/dashboard" replace />;

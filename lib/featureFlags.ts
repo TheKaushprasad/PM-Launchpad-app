@@ -13,10 +13,9 @@ export const isAiInterviewTextEnabled = env.DEV === true || env.VITE_AI_INTERVIE
 // The interview studio is open when either mode is.
 export const isAnyAiInterviewEnabled = isAiInterviewEnabled || isAiInterviewTextEnabled;
 
-// The PM → AI PM course is local-only for now: on in `npm run dev`, off on the live site.
-// To launch it, set VITE_AI_PM_COURSE_ENABLED=true in Vercel and redeploy. Written with full
-// `import.meta.env.X` paths so the build can drop the course code entirely when it is off.
-export const isAiPmCourseEnabled = import.meta.env.DEV || import.meta.env.VITE_AI_PM_COURSE_ENABLED === 'true';
+// The PM → AI PM course is live (2026-12-15). To switch it off, set VITE_AI_PM_COURSE_ENABLED=false in
+// Vercel and redeploy. Written with full `import.meta.env.X` paths so the build can drop the course code when it is off.
+export const isAiPmCourseEnabled = import.meta.env.VITE_AI_PM_COURSE_ENABLED !== 'false';
 
 // The PM Assignment Solver is live. To switch it off, set VITE_ASSIGNMENT_SOLVER_ENABLED=false in
 // Vercel and redeploy; the server reads the same variable.

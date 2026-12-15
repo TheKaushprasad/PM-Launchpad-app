@@ -30,8 +30,8 @@ const MODULE_ITEMS = [
 ];
 
 const OTHER_NAV_ITEMS = [
-  // Local-only course; never listed on the live site.
-  ...(isAiPmCourseEnabled ? [{ label: 'PM → AI PM', icon: GraduationCap, path: '/ai-pm' }] : []),
+  // PM → AI PM course (switch off with VITE_AI_PM_COURSE_ENABLED=false).
+  ...(isAiPmCourseEnabled ? [{ label: 'PM → AI PM', icon: GraduationCap, path: '/ai-pm', badge: 'New' }] : []),
   { label: 'AI Mock Interview', icon: Sparkles, path: '/interview-studio', badge: isAnyAiInterviewEnabled ? 'AI' : 'Soon' },
   ...(isProductBuddyEnabled ? [{ label: 'Product Buddy', icon: Users, path: '/buddy', badge: 'New' }] : []),
   { label: 'PM Jobs', icon: Briefcase, path: '/jobs', badge: 'New' },

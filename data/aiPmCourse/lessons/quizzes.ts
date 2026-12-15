@@ -1,4 +1,4 @@
-import type { QuizQuestion } from '../levelTypes';
+import type { QuizQuestion } from './types';
 
 // Week 1 quizzes. Day 1, 2, 4 and 5 questions are the owner's own (from the "AI PM - 90 days" document);
 // Day 1's explanations are the owner's too. Claude wrote the Day 0 and Day 3 quizzes, the correct answers for
