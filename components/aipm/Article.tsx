@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowDown, PlayCircle } from 'lucide-react';
 
-// Renders lesson text written in a small Markdown-like format (see data/aiPmCourse/week1/text.ts):
+// Renders lesson text written in a small Markdown-like format (see data/aiPmCourse/lessons/text.ts):
 // ## and ### headings, paragraphs with **bold**, "- " and "1. " lists, "> " quotes, ``` code, ```flow chains,
 // | tables |, "@video <YouTube id> <title>" and "@image <file in /ai-pm/> <alt text>".
 

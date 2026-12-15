@@ -1,4 +1,4 @@
-// Week 1 lesson text, from the owner's "AI PM - 90 days" document (Days 0 to 5, sent 2026-11-14).
+// Days 0 to 5 lesson text, from the owner's "AI PM - 90 days" document (Days 0 to 5, sent 2026-11-14).
 // Lightly cleaned when copied from the PDF (tables, code blocks and line breaks rebuilt). Markdown-style, rendered by
 // components/aipm/Article.tsx: ## and ### headings, **bold**, lists, > quotes, ``` code, ```flow chains, | tables |,
 // "@video <YouTube id> <title>" and "@image <file in public/ai-pm> <alt text>".

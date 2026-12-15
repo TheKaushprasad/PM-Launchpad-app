@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { CheckCircle2, ListChecks, RotateCcw, XCircle } from 'lucide-react';
-import type { QuizQuestion } from '../../data/aiPmCourse/levelTypes';
+import type { QuizQuestion } from '../../data/aiPmCourse/lessons/types';
 
 // Optional lesson quiz. Passing means every answer is correct; wrong answers can be changed and checked again.
 
